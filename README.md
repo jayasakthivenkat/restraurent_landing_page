@@ -1,70 +1,127 @@
-# Getting Started with Create React App
+# Restaurant Landing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## About Thiranity Tech
 
-## Available Scripts
+**Thiranity Tech** is a technology company focused on building modern, user-friendly, and scalable digital products. We create web applications and software solutions that help businesses improve their online presence and customer experience.
 
-In the project directory, you can run:
+Our goal is to deliver clean design, strong functionality, and practical solutions through technology.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Project Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Restaurant Landing Page** is a responsive web application built to showcase a restaurant online.
 
-### `npm test`
+This project includes:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* Attractive landing page UI
+* Restaurant branding and hero section
+* Menu display section
+* About section
+* Contact section
+* Modern responsive design for desktop and mobile
 
-### `npm run build`
+This project is designed to give restaurants a professional online presence and improve customer engagement.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Frontend
 
-### `npm run eject`
+* HTML / CSS / JavaScript *(or React/Vite — update if needed)*
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Backend
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* Python
+* FastAPI
+* Uvicorn
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Project Setup
 
-## Learn More
+## Run Frontend
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 1. Clone repository
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+git clone https://github.com/Thiranity-Tech/restaurant_landing_page.git
+```
 
-### Code Splitting
+### 2. Move into frontend folder
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+cd restaurant_landing_page/frontend
+```
 
-### Analyzing the Bundle Size
+### 3. Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm install
+```
 
-### Making a Progressive Web App
+### 4. Start frontend server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm run dev
+```
 
-### Advanced Configuration
+Frontend usually runs on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+http://localhost:5173
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+# Run Backend
 
-### `npm run build` fails to minify
+### 1. Open backend folder
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+cd backend
+```
+
+### 2. Create virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate virtual environment
+
+### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+### Install required packages
+
+```bash
+pip install -r requirements.txt
+```
+
+### Start backend server
+
+```bash
+uvicorn main:app --reload
+```
+
+Backend runs on:
+
+```bash
+http://127.0.0.1:8000
+```
+
+---
+
+## Features
+
+* Responsive UI
+* Clean restaurant landing page design
+* Fast loading
+* Backend API integration
+* Easy deployment
+---
